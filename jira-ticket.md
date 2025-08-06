@@ -1,4 +1,5 @@
 [ https://davidvapna-aiola-task.atlassian.net/jira/software/projects/DP/boards/1?selectedIssue=DP-7 ]
+
 Description:
 
 A customer on macOS (Python 3.8) attempted to install the aiOla SDK using the documented command:
@@ -66,4 +67,5 @@ Medium – user is blocked from starting integration but the system itself is no
 
 
 Escalation Needed?:
+
 Yes – Quickstart fails for new users, potential onboarding issue (and this is beyond support’s ability to fix alone)
